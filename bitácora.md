@@ -1,1 +1,1 @@
-
+01/12/2026 - Creé este repositorio, sus carpetas, y demás, tardé un poco más de 30 minutos porque la verdad nunca había usado GitHub. Lo que más me costó fue entender la interfaz de GitHub. Lo que aprendí fue a interactuar más fluidamente con GitHub
