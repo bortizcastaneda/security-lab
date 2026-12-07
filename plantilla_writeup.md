@@ -1,1 +1,28 @@
+# [Nombre del reto / lab]
 
+**Fecha:** DD/MM/AAAA
+**Plataforma:** (PortSwigger / Juice Shop / Metasploitable / …)
+**Dificultad:** (si aplica)
+
+## Objetivo
+Qué había que lograr en una frase.
+
+## Herramientas
+Qué usé (Burp, sqlmap, navegador, etc.).
+
+## Pasos
+1. Qué hice, en orden.
+2. Qué observé en cada paso.
+3. El payload o acción final que resolvió el reto.
+
+## Evidencia
+Captura, URL del payload, o línea de salida que prueba que funcionó.
+
+## Causa raíz
+Por qué la aplicación era vulnerable (el error de fondo).
+
+## Cómo se corrige
+Qué tendría que cambiar el desarrollador para cerrar la falla.
+
+## Qué aprendí
+Una o dos frases con lo que me llevo.
